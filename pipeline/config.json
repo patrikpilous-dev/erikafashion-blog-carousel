@@ -1204,6 +1204,14 @@
         "/kosik/"
       ],
       "added": "2026-11-29"
+    },
+    "/blog/damsky-kozisek/": {
+      "categories": [
+        "/slevy/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-11-30"
     }
   },
   "fallback_categories": [
