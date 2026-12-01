@@ -1212,6 +1212,14 @@
         "/kosik/"
       ],
       "added": "2026-11-30"
+    },
+    "/blog/vanocni-svetr-damsky/": {
+      "categories": [
+        "/slevy/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-12-01"
     }
   },
   "fallback_categories": [
