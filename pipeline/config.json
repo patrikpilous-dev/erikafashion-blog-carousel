@@ -1220,6 +1220,14 @@
         "/kosik/"
       ],
       "added": "2026-12-01"
+    },
+    "/blog/damske-lodicky/": {
+      "categories": [
+        "/slevy/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-12-03"
     }
   },
   "fallback_categories": [
