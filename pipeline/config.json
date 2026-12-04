@@ -1228,6 +1228,14 @@
         "/kosik/"
       ],
       "added": "2026-12-03"
+    },
+    "/blog/damske-sako/": {
+      "categories": [
+        "/slevy/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-12-04"
     }
   },
   "fallback_categories": [
