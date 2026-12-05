@@ -1236,6 +1236,22 @@
         "/kosik/"
       ],
       "added": "2026-12-04"
+    },
+    "/blog/bolerko-k-satum/": {
+      "categories": [
+        "/saty-na-ples-zelena/",
+        "/saty-na-ples-vinova/",
+        "/saty-na-svatbu-host-svedek/"
+      ],
+      "added": "2026-12-05"
+    },
+    "/blog/spolecenske-kalhoty-damske/": {
+      "categories": [
+        "/elegantni-kalhoty/",
+        "/siroke-kalhoty/",
+        "/trpytive-kalhoty/"
+      ],
+      "added": "2026-12-05"
     }
   },
   "fallback_categories": [
