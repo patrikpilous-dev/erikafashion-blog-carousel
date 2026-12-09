@@ -1268,6 +1268,14 @@
         "/dziny-wide-leg/"
       ],
       "added": "2026-12-08"
+    },
+    "/blog/modre-saty/": {
+      "categories": [
+        "/saty-sukne-modra/",
+        "/obuv-lodicky-cerna/",
+        "/obuv-lodicky-stribrna/"
+      ],
+      "added": "2026-12-09"
     }
   },
   "fallback_categories": [
