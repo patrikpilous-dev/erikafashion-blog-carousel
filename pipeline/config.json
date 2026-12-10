@@ -1276,6 +1276,38 @@
         "/obuv-lodicky-stribrna/"
       ],
       "added": "2026-12-09"
+    },
+    "/blog/dress-code-na-vanocni-vecirek/": {
+      "categories": [
+        "/trpytive-kalhoty/",
+        "/kalhotove-kostymy-vecerni/",
+        "/spolecenska-saka/"
+      ],
+      "added": "2026-12-10"
+    },
+    "/blog/jak-se-sladit-na-rodinne-vanocni-foceni/": {
+      "categories": [
+        "/vanocni-obleceni/",
+        "/vanocni-obleceni-saty/",
+        "/vanocni-obleceni-svetry/"
+      ],
+      "added": "2026-12-10"
+    },
+    "/blog/satenova-sukne/": {
+      "categories": [
+        "/sukne-zavinovaci/",
+        "/sukne-satenove/",
+        "/sukne-s-rozparkem/"
+      ],
+      "added": "2026-12-10"
+    },
+    "/blog/vanocni-outfit-do-1500-kc/": {
+      "categories": [
+        "/saty-trpytive/",
+        "/topy-s-flitry/",
+        "/sukne-trpytive/"
+      ],
+      "added": "2026-12-10"
     }
   },
   "fallback_categories": [
