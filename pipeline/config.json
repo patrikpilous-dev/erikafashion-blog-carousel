@@ -1308,6 +1308,14 @@
         "/sukne-trpytive/"
       ],
       "added": "2026-12-10"
+    },
+    "/blog/zlate-saty/": {
+      "categories": [
+        "/saty-na-ples-vecerni/",
+        "/spolecenske-saty/",
+        "/koktejlove-saty/"
+      ],
+      "added": "2026-12-11"
     }
   },
   "fallback_categories": [
