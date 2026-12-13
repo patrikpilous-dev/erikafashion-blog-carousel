@@ -1324,6 +1324,14 @@
         "/sandaly-na-vysokem-podpatku/"
       ],
       "added": "2026-12-12"
+    },
+    "/blog/flitrova-sukne/": {
+      "categories": [
+        "/rolaky/",
+        "/svetry/",
+        "/kosile/"
+      ],
+      "added": "2026-12-13"
     }
   },
   "fallback_categories": [
