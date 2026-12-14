@@ -1332,6 +1332,14 @@
         "/kosile/"
       ],
       "added": "2026-12-13"
+    },
+    "/blog/koktejlove-saty/": {
+      "categories": [
+        "/cerne-saty/",
+        "/trpytive-saty/",
+        "/sukne-soupravy-komplety/"
+      ],
+      "added": "2026-12-14"
     }
   },
   "fallback_categories": [
