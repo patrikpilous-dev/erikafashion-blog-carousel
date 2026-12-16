@@ -1340,6 +1340,14 @@
         "/sukne-soupravy-komplety/"
       ],
       "added": "2026-12-14"
+    },
+    "/blog/saty-s-odhalenymi-zady/": {
+      "categories": [
+        "/saty-na-ples-zelena/",
+        "/saty-na-ples/",
+        "/topy-bolerka/"
+      ],
+      "added": "2026-12-16"
     }
   },
   "fallback_categories": [
