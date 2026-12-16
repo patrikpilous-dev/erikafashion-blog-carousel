@@ -1348,6 +1348,14 @@
         "/topy-bolerka/"
       ],
       "added": "2026-12-16"
+    },
+    "/blog/tylove-saty/": {
+      "categories": [
+        "/druzicky/",
+        "/saty-na-svatbu/",
+        "/saty-na-ples-bezova/"
+      ],
+      "added": "2026-12-16"
     }
   },
   "fallback_categories": [
