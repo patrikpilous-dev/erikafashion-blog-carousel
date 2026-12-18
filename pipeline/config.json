@@ -1364,6 +1364,14 @@
         "/body-krajkove/"
       ],
       "added": "2026-12-17"
+    },
+    "/blog/jak-vybrat-saty-na-ples/": {
+      "categories": [
+        "/krajkove-saty/",
+        "/spolecenske-saty/",
+        "/trpytive-saty/"
+      ],
+      "added": "2026-12-18"
     }
   },
   "fallback_categories": [
