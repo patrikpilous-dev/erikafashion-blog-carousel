@@ -1372,6 +1372,14 @@
         "/trpytive-saty/"
       ],
       "added": "2026-12-18"
+    },
+    "/blog/pletena-vesta/": {
+      "categories": [
+        "/darky/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-12-19"
     }
   },
   "fallback_categories": [
