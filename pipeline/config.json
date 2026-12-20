@@ -1380,6 +1380,14 @@
         "/kosik/"
       ],
       "added": "2026-12-19"
+    },
+    "/blog/dlouhy-svetr/": {
+      "categories": [
+        "/darky/",
+        "/registrace/",
+        "/kosik/"
+      ],
+      "added": "2026-12-20"
     }
   },
   "fallback_categories": [
