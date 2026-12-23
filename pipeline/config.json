@@ -1396,6 +1396,14 @@
         "/saty-vanoc/"
       ],
       "added": "2026-12-22"
+    },
+    "/blog/vzorovane-puncochace/": {
+      "categories": [
+        "/registrace/",
+        "/kosik/",
+        "/saty-vanoc/"
+      ],
+      "added": "2026-12-23"
     }
   },
   "fallback_categories": [
