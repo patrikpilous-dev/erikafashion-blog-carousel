@@ -1404,6 +1404,22 @@
         "/saty-vanoc/"
       ],
       "added": "2026-12-23"
+    },
+    "/blog/fialove-saty/": {
+      "categories": [
+        "/saty-sukne-fialova/",
+        "/saty-na-ples-fialova/",
+        "/trpytive-saty/"
+      ],
+      "added": "2026-12-25"
+    },
+    "/blog/kozenkova-bunda/": {
+      "categories": [
+        "/siroke-dziny/",
+        "/tilka/",
+        "/kozacky/"
+      ],
+      "added": "2026-12-25"
     }
   },
   "fallback_categories": [
