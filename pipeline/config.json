@@ -1420,6 +1420,14 @@
         "/kozacky/"
       ],
       "added": "2026-12-25"
+    },
+    "/blog/dlouhy-kabat/": {
+      "categories": [
+        "/kabaty-dlouhe/",
+        "/kabaty-elegantni/",
+        "/cerne-kabaty/"
+      ],
+      "added": "2026-12-26"
     }
   },
   "fallback_categories": [
