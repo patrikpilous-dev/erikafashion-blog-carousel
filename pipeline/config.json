@@ -1444,6 +1444,14 @@
         "/sandaly-na-vysokem-podpatku/"
       ],
       "added": "2026-12-28"
+    },
+    "/blog/saty-s-dlouhym-rukavem/": {
+      "categories": [
+        "/saty-dlouhy-rukav/",
+        "/saty-zimni/",
+        "/saty-spolecenske-vinova/"
+      ],
+      "added": "2026-12-29"
     }
   },
   "fallback_categories": [
