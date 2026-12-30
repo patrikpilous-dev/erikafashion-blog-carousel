@@ -1452,6 +1452,14 @@
         "/saty-spolecenske-vinova/"
       ],
       "added": "2026-12-29"
+    },
+    "/blog/spolecensky-overal/": {
+      "categories": [
+        "/overaly-spolecenske/",
+        "/elegantni-overaly/",
+        "/trpytive-overaly/"
+      ],
+      "added": "2026-12-30"
     }
   },
   "fallback_categories": [
