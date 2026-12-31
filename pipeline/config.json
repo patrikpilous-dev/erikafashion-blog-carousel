@@ -1460,6 +1460,14 @@
         "/trpytive-overaly/"
       ],
       "added": "2026-12-30"
+    },
+    "/blog/bezove-saty/": {
+      "categories": [
+        "/pasky/",
+        "/vysoke-kozacky/",
+        "/kozacky/"
+      ],
+      "added": "2026-12-31"
     }
   },
   "fallback_categories": [
