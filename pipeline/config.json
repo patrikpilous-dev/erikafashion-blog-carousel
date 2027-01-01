@@ -1468,6 +1468,14 @@
         "/kozacky/"
       ],
       "added": "2026-12-31"
+    },
+    "/blog/zelene-saty/": {
+      "categories": [
+        "/saty-na-svatbu-zelena/",
+        "/saty-na-ples-zelena/",
+        "/elegantni-saty-zelena/"
+      ],
+      "added": "2027-01-01"
     }
   },
   "fallback_categories": [
