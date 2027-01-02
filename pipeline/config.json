@@ -1476,6 +1476,14 @@
         "/elegantni-saty-zelena/"
       ],
       "added": "2027-01-01"
+    },
+    "/blog/spolecensky-kalhotovy-kostym/": {
+      "categories": [
+        "/body/",
+        "/elegantni-topy/",
+        "/sandaly-na-vysokem-podpatku/"
+      ],
+      "added": "2027-01-02"
     }
   },
   "fallback_categories": [
